@@ -38,6 +38,8 @@ cd backend && uv run python -m network.train            # --epochs, --learning-r
 
 ## Équipe
 
+Projet réalisé en équipe à Polytech (module DATA731). Dépôt d'origine : [antoine-tena/polytech-data731-vision](https://github.com/antoine-tena/polytech-data731-vision).
+
 - [@antoine-tena](https://github.com/antoine-tena)
 - [@NathanBarrachin](https://github.com/NathanBarrachin)
 - [@Trofymov-Pavlo](https://github.com/Trofymov-Pavlo)
