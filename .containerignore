@@ -1,0 +1,24 @@
+# Context of the images: the root of the repo, without what tools regenerate nor secrets.
+.git
+.claude/worktrees
+**/.env
+**/.env.*
+**/node_modules
+**/.venv
+**/__pycache__
+**/.mypy_cache
+**/.ruff_cache
+**/.pytest_cache
+**/coverage.xml
+**/.coverage
+**/htmlcov
+**/.nuxt
+**/.output
+**/.next
+**/.astro
+**/dist
+**/db.sqlite3
+**/staticfiles
+**/__marimo__
+backend/data/raw
+backend/data/interim

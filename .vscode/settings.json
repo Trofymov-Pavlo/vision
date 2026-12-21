@@ -1,0 +1,20 @@
+{
+  "editor.formatOnSave": true,
+  "editor.rulers": [100],
+  "files.eol": "\n",
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+  "search.exclude": {
+    ".claude/worktrees": true
+  },
+  "git.detectWorktrees": true,
+  "scm.alwaysShowRepositories": true,
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff"
+  },
+  "containers.containerClient": "com.microsoft.visualstudio.containers.podman",
+  "containers.orchestratorClient": "com.microsoft.visualstudio.orchestrators.podmancompose",
+  "[markdown]": {
+    "files.trimTrailingWhitespace": false
+  }
+}

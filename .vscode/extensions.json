@@ -1,0 +1,13 @@
+{
+  "recommendations": [
+    "editorconfig.editorconfig",
+    "anthropic.claude-code",
+    "github.vscode-pull-request-github",
+    "davidanson.vscode-markdownlint",
+    "ms-python.python",
+    "charliermarsh.ruff",
+    "ms-python.mypy-type-checker",
+    "marimo-team.vscode-marimo",
+    "ms-azuretools.vscode-containers"
+  ]
+}

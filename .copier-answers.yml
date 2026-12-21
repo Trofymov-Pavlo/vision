@@ -1,0 +1,28 @@
+# kiln's answers for this project: never edit by hand, `kiln set` changes them.
+_commit: v0.4.10-19-g0df5ac5
+_src_path: https://github.com/antoine-tena/kiln.git
+backend: data
+ci_runner: github
+compact_window: 400000
+created: '2026-10-10'
+deploy: none
+description: IA écrite à la main (NumPy) qui reconnaît les chiffres manuscrits ou
+    imprimés.
+frontend: streamlit
+language: fr
+language_custom: false
+name: vision
+north_star: Vision en service
+owner: antoine-tena
+podman: true
+prod_health_url: ''
+project_type: dashboard
+serena: false
+size: small
+statusline_ci: true
+team:
+- antoine-tena
+- NathanBarrachin
+- Trofymov-Pavlo
+timezone: Europe/Paris
+title: Vision
